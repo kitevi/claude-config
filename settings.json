@@ -1,0 +1,22 @@
+{
+  "env": {
+    "CLAUDE_CODE_SUBAGENT_MODEL": "haiku",
+    "CLAUDE_CODE_SUBAGENT_MODEL_FORCE": "1",
+    "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE": "1"
+  },
+  "attribution": {
+    "commit": "",
+    "pr": "",
+    "sessionUrl": false
+  },
+  "workflowKeywordTriggerEnabled": false,
+  "feedbackDrafts": "off",
+  "promptSuggestionEnabled": false,
+  "awaySummaryEnabled": false,
+  "autoMemoryEnabled": false,
+  "autoDreamEnabled": false,
+  "theme": "auto",
+  "precomputeCompactionEnabled": false,
+  "idleCompaction": true,
+  "autoContinueAtUsageLimit": false
+}
